@@ -8,6 +8,8 @@ I built this lab to practice both sides of a security incident: generating a rea
 
 **Result:** an automated SMB brute-force attack against a Windows Server target was detected by a custom Splunk alert that correctly identified the targeted account and the attacker's source IP address.
 
+**Background:** this lab is a natural progression from my earlier [windows-auth-detection-lab](https://github.com/srhoads81/windows-auth-detection-lab) project, which proved the same brute-force detection logic against a synthetic/static dataset with no VM involved. This project builds and attacks a real environment end-to-end — a live Windows Server target generating real Security events, ingested by an actual SIEM — rather than working from pre-made sample data.
+
 ## Environment
 
 | Component | Details |
